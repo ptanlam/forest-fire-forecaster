@@ -1,0 +1,5 @@
+.venv
+datasets
+*.ipynb
+__pycache__
+.git
